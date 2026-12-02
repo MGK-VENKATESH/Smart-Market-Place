@@ -8,7 +8,7 @@ An interactive Streamlit dashboard and marketplace analytics project organized a
 
 | Version | Tag | Milestone Description | Direct Browser Link |
 | :--- | :--- | :--- | :--- |
-| **Version 2 (Latest)** | `v2.0.0` | Updated up to Module 2 (`module01.json`, `module02.json`, and updated dashboard modules) | [Browse v2.0.0 Files](https://github.com/MGK-VENKATESH/Smart-Market-Place/tree/v2.0.0) |
+| **Version 2 (Latest)** | `v2.0.0` | Updated up to Module 2 (`module01.json`, `module02.json`, and updated dashboard modules) | [Browse v2.0.0 Files](https://github.com/MGK-VENKATESH/Smart-Market-Place/tree/v2.0.1) |
 | **Version 1 (Initial)** | `v1.0.0` | Initial task submission (up to Module 1) | [Browse v1.0.0 Files](https://github.com/MGK-VENKATESH/Smart-Market-Place/tree/v1.0.0) |
 
 ---
