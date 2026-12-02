@@ -1,0 +1,431 @@
+{
+  "title": "Profiling-driven optimisation",
+  "size": 1000,
+  "event_count": 1000,
+  "queries": [
+    [
+      "laptop",
+      60000
+    ],
+    [
+      "tablet",
+      30000
+    ],
+    [
+      "smartphone",
+      50000
+    ],
+    [
+      "laptop",
+      60000
+    ],
+    [
+      "tablet",
+      30000
+    ],
+    [
+      "smartphone",
+      50000
+    ],
+    [
+      "laptop",
+      60000
+    ],
+    [
+      "tablet",
+      30000
+    ],
+    [
+      "smartphone",
+      50000
+    ]
+  ],
+  "before_profile": [
+    {
+      "function": "naive_duplicates",
+      "file": "duplicates.py",
+      "line": 40,
+      "calls": 1,
+      "self_seconds": 0.018648846,
+      "cumulative_seconds": 0.018670834
+    },
+    {
+      "function": "append",
+      "file": "events.py",
+      "line": 47,
+      "calls": 1000,
+      "self_seconds": 0.0008522870000000001,
+      "cumulative_seconds": 0.0016779520000000001
+    },
+    {
+      "function": "capacity",
+      "file": "events.py",
+      "line": 39,
+      "calls": 6011,
+      "self_seconds": 0.000368277,
+      "cumulative_seconds": 0.000500666
+    },
+    {
+      "function": "linear_search",
+      "file": "search.py",
+      "line": 14,
+      "calls": 9,
+      "self_seconds": 0.00036567100000000003,
+      "cumulative_seconds": 0.000399913
+    },
+    {
+      "function": "potential",
+      "file": "events.py",
+      "line": 43,
+      "calls": 3000,
+      "self_seconds": 0.00032371,
+      "cumulative_seconds": 0.0005700200000000001
+    },
+    {
+      "function": "<built-in method builtins.len>",
+      "file": "~",
+      "line": 0,
+      "calls": 6012,
+      "self_seconds": 0.000132473,
+      "cumulative_seconds": 0.000132473
+    },
+    {
+      "function": "ingest_and_search",
+      "file": "ingestion.py",
+      "line": 7,
+      "calls": 1,
+      "self_seconds": 0.000131223,
+      "cumulative_seconds": 0.0209295
+    },
+    {
+      "function": "<method 'append' of 'list' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 2100,
+      "self_seconds": 5.0189000000000003e-05,
+      "cumulative_seconds": 5.0189000000000003e-05
+    },
+    {
+      "function": "__iter__",
+      "file": "events.py",
+      "line": 69,
+      "calls": 1001,
+      "self_seconds": 4.5574e-05,
+      "cumulative_seconds": 4.5574e-05
+    },
+    {
+      "function": "validate_query",
+      "file": "search.py",
+      "line": 7,
+      "calls": 9,
+      "self_seconds": 4.998e-06,
+      "cumulative_seconds": 5.957000000000001e-06
+    },
+    {
+      "function": "<listcomp>",
+      "file": "query_engines.py",
+      "line": 24,
+      "calls": 1,
+      "self_seconds": 2.379e-06,
+      "cumulative_seconds": 0.000402292
+    },
+    {
+      "function": "<lambda>",
+      "file": "session05.py",
+      "line": 34,
+      "calls": 1,
+      "self_seconds": 1.667e-06,
+      "cumulative_seconds": 0.020931167
+    },
+    {
+      "function": "<built-in method builtins.max>",
+      "file": "~",
+      "line": 0,
+      "calls": 11,
+      "self_seconds": 1.289e-06,
+      "cumulative_seconds": 1.289e-06
+    },
+    {
+      "function": "__init__",
+      "file": "events.py",
+      "line": 33,
+      "calls": 1,
+      "self_seconds": 7.5e-07,
+      "cumulative_seconds": 7.5e-07
+    },
+    {
+      "function": "repeated_scan",
+      "file": "query_engines.py",
+      "line": 23,
+      "calls": 1,
+      "self_seconds": 6.67e-07,
+      "cumulative_seconds": 0.00040295900000000004
+    },
+    {
+      "function": "<method 'strip' of 'str' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 9,
+      "self_seconds": 5.85e-07,
+      "cumulative_seconds": 5.85e-07
+    },
+    {
+      "function": "<built-in method builtins.isinstance>",
+      "file": "~",
+      "line": 0,
+      "calls": 9,
+      "self_seconds": 3.7400000000000004e-07,
+      "cumulative_seconds": 3.7400000000000004e-07
+    },
+    {
+      "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1,
+      "self_seconds": 2.5000000000000004e-07,
+      "cumulative_seconds": 2.5000000000000004e-07
+    },
+    {
+      "function": "__len__",
+      "file": "events.py",
+      "line": 73,
+      "calls": 2,
+      "self_seconds": 2.08e-07,
+      "cumulative_seconds": 2.08e-07
+    }
+  ],
+  "after_profile": [
+    {
+      "function": "append",
+      "file": "events.py",
+      "line": 47,
+      "calls": 1000,
+      "self_seconds": 0.000850721,
+      "cumulative_seconds": 0.0016692100000000002
+    },
+    {
+      "function": "fingerprint",
+      "file": "duplicates.py",
+      "line": 11,
+      "calls": 1001,
+      "self_seconds": 0.000615223,
+      "cumulative_seconds": 0.000988008
+    },
+    {
+      "function": "capacity",
+      "file": "events.py",
+      "line": 39,
+      "calls": 6011,
+      "self_seconds": 0.00037051600000000004,
+      "cumulative_seconds": 0.000497509
+    },
+    {
+      "function": "linear_search",
+      "file": "search.py",
+      "line": 14,
+      "calls": 9,
+      "self_seconds": 0.00036403,
+      "cumulative_seconds": 0.000396291
+    },
+    {
+      "function": "potential",
+      "file": "events.py",
+      "line": 43,
+      "calls": 3000,
+      "self_seconds": 0.000319604,
+      "cumulative_seconds": 0.000564647
+    },
+    {
+      "function": "find_duplicates",
+      "file": "duplicates.py",
+      "line": 20,
+      "calls": 1,
+      "self_seconds": 0.000294732,
+      "cumulative_seconds": 0.0013755
+    },
+    {
+      "function": "<method 'digest' of '_blake2.blake2b' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1001,
+      "self_seconds": 0.00022826900000000002,
+      "cumulative_seconds": 0.00022826900000000002
+    },
+    {
+      "function": "ingest_and_search",
+      "file": "ingestion.py",
+      "line": 7,
+      "calls": 1,
+      "self_seconds": 0.000139033,
+      "cumulative_seconds": 0.0036265000000000004
+    },
+    {
+      "function": "<built-in method builtins.len>",
+      "file": "~",
+      "line": 0,
+      "calls": 6012,
+      "self_seconds": 0.000127076,
+      "cumulative_seconds": 0.000127076
+    },
+    {
+      "function": "<method 'setdefault' of 'dict' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1000,
+      "self_seconds": 5.6957000000000004e-05,
+      "cumulative_seconds": 5.6957000000000004e-05
+    },
+    {
+      "function": "<method 'append' of 'list' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 2100,
+      "self_seconds": 5.3024000000000006e-05,
+      "cumulative_seconds": 5.3024000000000006e-05
+    },
+    {
+      "function": "<method 'encode' of 'str' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1001,
+      "self_seconds": 5.3003e-05,
+      "cumulative_seconds": 5.3003e-05
+    },
+    {
+      "function": "<method 'to_bytes' of 'int' objects>",
+      "file": "~",
+      "line": 0,
+      "calls": 1001,
+      "self_seconds": 5.1362e-05,
+      "cumulative_seconds": 5.1362e-05
+    },
+    {
+      "function": "__iter__",
+      "file": "events.py",
+      "line": 69,
+      "calls": 1001,
+      "self_seconds": 4.3256e-05,
+      "cumulative_seconds": 4.3256e-05
+    },
+    {
+      "function": "<built-in method from_bytes>",
+      "file": "~",
+      "line": 0,
+      "calls": 1001,
+      "self_seconds": 4.0151e-05,
+      "cumulative_seconds": 4.0151e-05
+    },
+    {
+      "function": "<built-in method builtins.sum>",
+      "file": "~",
+      "line": 0,
+      "calls": 1,
+      "self_seconds": 1.0416e-05,
+      "cumulative_seconds": 1.0416e-05
+    },
+    {
+      "function": "validate_query",
+      "file": "search.py",
+      "line": 7,
+      "calls": 9,
+      "self_seconds": 3.621e-06,
+      "cumulative_seconds": 4.4990000000000005e-06
+    },
+    {
+      "function": "<listcomp>",
+      "file": "query_engines.py",
+      "line": 24,
+      "calls": 1,
+      "self_seconds": 2.209e-06,
+      "cumulative_seconds": 0.00039850000000000004
+    },
+    {
+      "function": "<built-in method builtins.max>",
+      "file": "~",
+      "line": 0,
+      "calls": 11,
+      "self_seconds": 1.376e-06,
+      "cumulative_seconds": 1.376e-06
+    },
+    {
+      "function": "<lambda>",
+      "file": "session05.py",
+      "line": 35,
+      "calls": 1,
+      "self_seconds": 1.334e-06,
+      "cumulative_seconds": 0.0036278340000000004
+    }
+  ],
+  "timing": {
+    "before": {
+      "median_us": 19987.667000000543,
+      "min_us": 19808.040999999223,
+      "max_us": 20707.37499999886,
+      "samples_us": [
+        20441.124999999614,
+        20707.37499999886,
+        19987.667000000543,
+        19975.374999999574,
+        20043.917000000634,
+        19870.16699999877,
+        19808.040999999223
+      ],
+      "batch_size": 1
+    },
+    "after": {
+      "median_us": 2251.895750000177,
+      "min_us": 2239.9167500002372,
+      "max_us": 2257.2187500000673,
+      "samples_us": [
+        2251.0522500001075,
+        2252.3959999998233,
+        2239.9167500002372,
+        2249.166499999955,
+        2255.77099999974,
+        2257.2187500000673,
+        2251.895750000177
+      ],
+      "batch_size": 4
+    }
+  },
+  "speedup": 8.875929092187759,
+  "additional_peak_python_bytes": {
+    "before": 37416,
+    "after": 159279
+  },
+  "correctness": {
+    "full_pipeline_equal": true,
+    "duplicate_count": 100,
+    "query_match_counts": [
+      300,
+      50,
+      50,
+      300,
+      50,
+      50,
+      300,
+      50,
+      50
+    ],
+    "events_preserved": true
+  },
+  "measured_bottleneck": "Largest self-time entry before change: naive_duplicates (0.018649 profiler seconds). Full before/after call tables are saved.",
+  "one_change": "Replace pairwise unique-description comparisons with seeded 32-bit fingerprint buckets plus exact verification. Event buffering, search queries, input and output contracts are unchanged.",
+  "observation": "Median speedup = 8.88x.",
+  "explanation": "Profiling locates work; unprofiled repeated timings evaluate the change. Pairwise deduplication has quadratic worst-case comparisons. Fingerprinting reduces candidate comparisons under its hash assumptions but adds hashing/storage overhead, so small or highly duplicated inputs may not benefit. Cache/branch changes would instead affect constants without changing asymptotic scan growth.",
+  "sources": [
+    "https://docs.python.org/3.14/library/profile.html"
+  ],
+  "artifact": "L05_T05",
+  "session": 5,
+  "status": "passed",
+  "run_utc": "2026-12-01T16:36:59.696451+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

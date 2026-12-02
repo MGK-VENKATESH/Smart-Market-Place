@@ -1,0 +1,112 @@
+{
+  "title": "Offline query processing and exact service review",
+  "event_product_ids": [
+    "P1",
+    "P2",
+    "P1",
+    "P3",
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P3",
+    "P2"
+  ],
+  "distinct_queries": [
+    {
+      "range": [
+        0,
+        4
+      ],
+      "expected": 3,
+      "mo_answer": 3
+    },
+    {
+      "range": [
+        2,
+        7
+      ],
+      "expected": 4,
+      "mo_answer": 4
+    },
+    {
+      "range": [
+        4,
+        10
+      ],
+      "expected": 4,
+      "mo_answer": 4
+    },
+    {
+      "range": [
+        0,
+        10
+      ],
+      "expected": 4,
+      "mo_answer": 4
+    },
+    {
+      "range": [
+        5,
+        5
+      ],
+      "expected": 0,
+      "mo_answer": 0
+    }
+  ],
+  "mo_pointer_movement": 24,
+  "naive_scan_elements": 25,
+  "sqrt_decomposition_sum_checks": [
+    {
+      "range": [
+        0,
+        10
+      ],
+      "expected": 47,
+      "sqrt_sum": 47
+    },
+    {
+      "range": [
+        2,
+        7
+      ],
+      "expected": 24,
+      "sqrt_sum": 24
+    },
+    {
+      "range": [
+        4,
+        4
+      ],
+      "expected": 0,
+      "sqrt_sum": 0
+    },
+    {
+      "range": [
+        7,
+        10
+      ],
+      "expected": 16,
+      "sqrt_sum": 16
+    }
+  ],
+  "complexity": {
+    "Mo_sort": "O(q log q)",
+    "Mo_movement": "O((n+q)*sqrt(n)) typical bound for block ordering",
+    "sqrt_decomposition_range_sum": "O(sqrt(n))",
+    "naive_each_query": "O(range length)"
+  },
+  "explanation": "Mo\u2019s algorithm is for a known batch of offline queries and reorders intervals to reduce add/remove operations. Square-root decomposition splits an array into blocks and combines whole-block summaries with boundary scans. Online queries may instead need Fenwick or segment trees.",
+  "artifact": "L12_T12",
+  "session": 12,
+  "status": "passed",
+  "run_utc": "2026-12-01T16:37:01.227610+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

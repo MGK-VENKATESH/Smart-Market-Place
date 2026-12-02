@@ -1,0 +1,50 @@
+{
+  "title": "Suffix automata for description text",
+  "fixture_text": "ababa",
+  "state_count": 6,
+  "transition_count": 6,
+  "substring_queries": {
+    "aba": true,
+    "bab": true,
+    "ba": true,
+    "abc": false,
+    "abba": false,
+    "": true
+  },
+  "clone_concept_trace": [
+    {
+      "step": "extend characters",
+      "detail": "Create a current state with maximum represented length."
+    },
+    {
+      "step": "follow suffix links",
+      "detail": "Add missing transitions to the new state."
+    },
+    {
+      "step": "clone when needed",
+      "detail": "Split an existing state when its length is not one more than the predecessor."
+    },
+    {
+      "step": "redirect transitions",
+      "detail": "Redirect suffix-link-chain transitions that previously pointed to the split state."
+    }
+  ],
+  "complexity": {
+    "construction": "O(n) states/transitions for a fixed alphabet with suitable transition maps; Python dict operations are expected O(1)",
+    "membership": "O(m) expected transition lookups",
+    "states": "At most 2n-1 for n>=2"
+  },
+  "explanation": "A suffix automaton represents all substrings of one text through states, transitions and suffix links. Clone states preserve the required end-position equivalence. Use one automaton per product description or explicitly map separators to product IDs.",
+  "artifact": "L10_T10",
+  "session": 10,
+  "status": "passed",
+  "run_utc": "2026-12-01T16:37:01.225896+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

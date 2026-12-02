@@ -1,0 +1,67 @@
+{
+  "title": "Persistent catalogue snapshots",
+  "initial_stock": [
+    8,
+    3,
+    12,
+    5,
+    7,
+    2,
+    9,
+    4
+  ],
+  "versions": [
+    {
+      "version": 0,
+      "total_stock": 50,
+      "first_four": 28
+    },
+    {
+      "version": 1,
+      "total_stock": 47,
+      "first_four": 25
+    },
+    {
+      "version": 2,
+      "total_stock": 55,
+      "first_four": 25
+    }
+  ],
+  "updates": [
+    {
+      "from": 0,
+      "to": 1,
+      "index": 1,
+      "new_value": 0
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "index": 4,
+      "new_value": 15
+    }
+  ],
+  "correctness": {
+    "old_version_unchanged": true,
+    "latest_version_total": 55
+  },
+  "complexity": {
+    "build": "O(n)",
+    "point_update": "O(log n) new nodes",
+    "range_sum": "O(log n) for canonical segment decomposition",
+    "space_per_update": "O(log n) nodes; unchanged subtrees are shared"
+  },
+  "explanation": "Path copying creates a new root and copies only nodes along the updated path. V0 and V1 remain queryable after later updates. This is a persistent immutable snapshot, unlike overwriting a single mutable tree.",
+  "artifact": "L08_T08",
+  "session": 8,
+  "status": "passed",
+  "run_utc": "2026-12-01T16:37:01.223968+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

@@ -1,0 +1,43 @@
+{
+  "module": 2,
+  "status": "passed",
+  "sessions": [
+    {
+      "session": 7,
+      "title": "Range queries and lazy updates",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.223042+00:00"
+    },
+    {
+      "session": 8,
+      "title": "Persistent catalogue snapshots",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.223968+00:00"
+    },
+    {
+      "session": 9,
+      "title": "Suffix arrays and LCP",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.224930+00:00"
+    },
+    {
+      "session": 10,
+      "title": "Suffix automata",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.225896+00:00"
+    },
+    {
+      "session": 11,
+      "title": "Category trees and dynamic forests",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.226742+00:00"
+    },
+    {
+      "session": 12,
+      "title": "Offline query processing",
+      "status": "passed",
+      "run_utc": "2026-12-01T16:37:01.227610+00:00"
+    }
+  ],
+  "coverage": "Fenwick/lazy segment tree, path-copying persistence, suffix array/LCP reference with DC3 guided trace, suffix automaton, HLD with link-cut guided trace, Mo and sqrt decomposition."
+}
