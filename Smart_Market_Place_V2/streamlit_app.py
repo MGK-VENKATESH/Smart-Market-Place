@@ -13,6 +13,7 @@ pages = [
     st.Page("app_pages/saved.py", title="Saved products", icon=":material/bookmarks:"),
     st.Page("app_pages/insights.py", title="Inventory insights", icon=":material/insert_chart:"),
     st.Page("app_pages/sessions.py", title="Project sessions 1–12", icon=":material/school:"),
+    st.Page("app_pages/module3.py", title="Module 3 · Sessions 13–18", icon=":material/science:",),
 ]
 current = st.navigation(pages, position="hidden")
 with st.sidebar:

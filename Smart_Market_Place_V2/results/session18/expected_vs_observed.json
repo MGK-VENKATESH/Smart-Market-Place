@@ -1,0 +1,35 @@
+{
+  "session": 18,
+  "observed": {
+    "k": 4,
+    "candidates": {
+      "laptop": 400,
+      "phone": 250,
+      "headphones": 150
+    },
+    "exact_top_items": [
+      [
+        "laptop",
+        400
+      ],
+      [
+        "phone",
+        250
+      ],
+      [
+        "headphones",
+        150
+      ],
+      [
+        "q197",
+        1
+      ],
+      [
+        "q92",
+        1
+      ]
+    ],
+    "candidate_bound": "Any item with frequency > N/k is retained by Misra-Gries; candidate ranking is verified with exact counts."
+  },
+  "reference": "Exact reference values are included where applicable; approximate estimates state their assumptions."
+}

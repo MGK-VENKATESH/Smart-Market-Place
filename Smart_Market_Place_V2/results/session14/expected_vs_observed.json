@@ -1,0 +1,10 @@
+{
+  "session": 14,
+  "observed": {
+    "exact_unique": 750,
+    "hll_estimate": 761,
+    "relative_error": 0.014666666666666666,
+    "register_bytes": 1024
+  },
+  "reference": "Exact reference values are included where applicable; approximate estimates state their assumptions."
+}
