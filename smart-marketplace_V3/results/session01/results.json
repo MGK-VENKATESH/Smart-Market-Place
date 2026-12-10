@@ -1,0 +1,150 @@
+{
+  "artifact": "L01_T01",
+  "query": {
+    "category": "laptop",
+    "max_price": 60000,
+    "price_operator": "<",
+    "stock_operator": "> 0"
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "expected_sha256": "93ce8287132a5488c7bef720fce4421642d8a9e5e497f9b588ad7c60803c796e",
+  "run_utc": "2026-12-10T13:21:54.003443+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "implementation": "CPython",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "protocol": {
+    "data": "synthetic deterministic repetitions; identical attribute mix; unique IDs; 30% matches",
+    "timed": "uninstrumented linear search, query validation and result allocation/destruction",
+    "excluded": "loading, data generation, tracing, counters, block simulation and SQL oracle",
+    "warmup": "five searches plus batch calibration; each batch targets at least 10 ms",
+    "repeats": "nine batch means; report median and min/max; timeit disables cyclic GC during each batch",
+    "limitations": "local warm-process measurements; no cache flushing, CPU pinning or parallel execution"
+  },
+  "cases": [
+    {
+      "size": 20,
+      "matches": 6,
+      "correct": true,
+      "counts": {
+        "records_visited": 20,
+        "category_comparisons": 20,
+        "stock_comparisons": 14,
+        "price_comparisons": 10,
+        "output_appends": 6,
+        "predicate_comparisons": 44,
+        "counted_operations": 70
+      },
+      "simulated_input_block_reads": {
+        "4": 5,
+        "16": 2,
+        "64": 1
+      },
+      "ideal_predicate_rounds_p4": 5,
+      "timing": {
+        "unit": "microseconds per query",
+        "samples": 9,
+        "queries_per_sample": 8192,
+        "raw_sample_means_us": [
+          1.4580739746091789,
+          1.382090209960888,
+          1.3518880615237538,
+          1.35936486816415,
+          1.3953094482421595,
+          1.3510843505861077,
+          1.3414205322264185,
+          1.3582916259767541,
+          1.3495228271486435
+        ],
+        "median_us": 1.3582916259767541,
+        "min_us": 1.3414205322264185,
+        "max_us": 1.4580739746091789,
+        "ns_per_record": 67.9145812988377
+      }
+    },
+    {
+      "size": 1000,
+      "matches": 300,
+      "correct": true,
+      "counts": {
+        "records_visited": 1000,
+        "category_comparisons": 1000,
+        "stock_comparisons": 700,
+        "price_comparisons": 500,
+        "output_appends": 300,
+        "predicate_comparisons": 2200,
+        "counted_operations": 3500
+      },
+      "simulated_input_block_reads": {
+        "4": 250,
+        "16": 63,
+        "64": 16
+      },
+      "ideal_predicate_rounds_p4": 250,
+      "timing": {
+        "unit": "microseconds per query",
+        "samples": 9,
+        "queries_per_sample": 256,
+        "raw_sample_means_us": [
+          57.19189453125273,
+          57.07275390624822,
+          57.707679687504786,
+          56.513507812508415,
+          56.50862499999298,
+          61.32551953125231,
+          60.828773437507365,
+          59.90201953125218,
+          60.83398437500831
+        ],
+        "median_us": 57.707679687504786,
+        "min_us": 56.50862499999298,
+        "max_us": 61.32551953125231,
+        "ns_per_record": 57.707679687504786
+      }
+    },
+    {
+      "size": 10000,
+      "matches": 3000,
+      "correct": true,
+      "counts": {
+        "records_visited": 10000,
+        "category_comparisons": 10000,
+        "stock_comparisons": 7000,
+        "price_comparisons": 5000,
+        "output_appends": 3000,
+        "predicate_comparisons": 22000,
+        "counted_operations": 35000
+      },
+      "simulated_input_block_reads": {
+        "4": 2500,
+        "16": 625,
+        "64": 157
+      },
+      "ideal_predicate_rounds_p4": 2500,
+      "timing": {
+        "unit": "microseconds per query",
+        "samples": 9,
+        "queries_per_sample": 32,
+        "raw_sample_means_us": [
+          595.5286562500106,
+          580.6289062499914,
+          577.7135625000262,
+          585.9674687499484,
+          595.5156250000426,
+          638.2161562499267,
+          636.5937499999142,
+          595.2890625000596,
+          582.45181249994
+        ],
+        "median_us": 595.2890625000596,
+        "min_us": 577.7135625000262,
+        "max_us": 638.2161562499267,
+        "ns_per_record": 59.52890625000596
+      }
+    }
+  ]
+}

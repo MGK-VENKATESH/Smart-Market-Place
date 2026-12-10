@@ -1,0 +1,713 @@
+{
+  "title": "Heavy hitters and approximation review",
+  "rows": [
+    {
+      "method": "Misra-Gries",
+      "k": 5,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 5,
+      "error": -410,
+      "replacement_error": null,
+      "counter_slots": 4
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 5,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 2,
+      "error": -350,
+      "replacement_error": null,
+      "counter_slots": 4
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 5,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 2,
+      "error": -427,
+      "replacement_error": null,
+      "counter_slots": 4
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 5,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 1,
+      "error": -411,
+      "replacement_error": null,
+      "counter_slots": 4
+    },
+    {
+      "method": "Space-Saving",
+      "k": 5,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 503,
+      "error": 88,
+      "replacement_error": 489,
+      "counter_slots": 5
+    },
+    {
+      "method": "Space-Saving",
+      "k": 5,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 500,
+      "error": 148,
+      "replacement_error": 496,
+      "counter_slots": 5
+    },
+    {
+      "method": "Space-Saving",
+      "k": 5,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 500,
+      "error": 71,
+      "replacement_error": 498,
+      "counter_slots": 5
+    },
+    {
+      "method": "Space-Saving",
+      "k": 5,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 499,
+      "error": 87,
+      "replacement_error": 454,
+      "counter_slots": 5
+    },
+    {
+      "method": "Space-Saving",
+      "k": 5,
+      "product": "P003",
+      "exact": 401,
+      "estimate": 498,
+      "error": 97,
+      "replacement_error": 497,
+      "counter_slots": 5
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 332,
+      "error": -97,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 318,
+      "error": -97,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 316,
+      "error": -96,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P003",
+      "exact": 401,
+      "estimate": 305,
+      "error": -96,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 255,
+      "error": -97,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P015_R0039",
+      "exact": 3,
+      "estimate": 1,
+      "error": -2,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P012_R0034",
+      "exact": 2,
+      "estimate": 1,
+      "error": -1,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P002_R0006",
+      "exact": 3,
+      "estimate": 1,
+      "error": -2,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 10,
+      "product": "P019_R0046",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 9
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 429,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 415,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 413,
+      "error": 1,
+      "replacement_error": 2,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P003",
+      "exact": 401,
+      "estimate": 402,
+      "error": 1,
+      "replacement_error": 4,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 352,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P015_R0039",
+      "exact": 3,
+      "estimate": 98,
+      "error": 95,
+      "replacement_error": 97,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P012_R0034",
+      "exact": 2,
+      "estimate": 98,
+      "error": 96,
+      "replacement_error": 97,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P002_R0006",
+      "exact": 3,
+      "estimate": 98,
+      "error": 95,
+      "replacement_error": 97,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P019_R0046",
+      "exact": 1,
+      "estimate": 98,
+      "error": 97,
+      "replacement_error": 97,
+      "counter_slots": 10
+    },
+    {
+      "method": "Space-Saving",
+      "k": 10,
+      "product": "P018_R0026",
+      "exact": 2,
+      "estimate": 97,
+      "error": 95,
+      "replacement_error": 96,
+      "counter_slots": 10
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 397,
+      "error": -32,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 383,
+      "error": -32,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 380,
+      "error": -32,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P003",
+      "exact": 401,
+      "estimate": 369,
+      "error": -32,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 320,
+      "error": -32,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P018_R0047",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P003_R0036",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P011_R0003",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P019_R0003",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P001_R0019",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P020_R0042",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P018_R0026",
+      "exact": 2,
+      "estimate": 1,
+      "error": -1,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P015_R0039",
+      "exact": 3,
+      "estimate": 1,
+      "error": -2,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P012_R0034",
+      "exact": 2,
+      "estimate": 1,
+      "error": -1,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P002_R0006",
+      "exact": 3,
+      "estimate": 1,
+      "error": -2,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Misra-Gries",
+      "k": 20,
+      "product": "P019_R0046",
+      "exact": 1,
+      "estimate": 1,
+      "error": 0,
+      "replacement_error": null,
+      "counter_slots": 16
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P005",
+      "exact": 429,
+      "estimate": 429,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P002",
+      "exact": 415,
+      "estimate": 415,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P001",
+      "exact": 412,
+      "estimate": 412,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P003",
+      "exact": 401,
+      "estimate": 401,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P004",
+      "exact": 352,
+      "estimate": 352,
+      "error": 0,
+      "replacement_error": 0,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P018_R0047",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P003_R0036",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P011_R0003",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P019_R0003",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P001_R0019",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P020_R0042",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P018_R0026",
+      "exact": 2,
+      "estimate": 33,
+      "error": 31,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P015_R0039",
+      "exact": 3,
+      "estimate": 33,
+      "error": 30,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P012_R0034",
+      "exact": 2,
+      "estimate": 33,
+      "error": 31,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P002_R0006",
+      "exact": 3,
+      "estimate": 33,
+      "error": 30,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P019_R0046",
+      "exact": 1,
+      "estimate": 33,
+      "error": 32,
+      "replacement_error": 32,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P012_R0016",
+      "exact": 2,
+      "estimate": 32,
+      "error": 30,
+      "replacement_error": 31,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P005_R0040",
+      "exact": 2,
+      "estimate": 32,
+      "error": 30,
+      "replacement_error": 31,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P014_R0039",
+      "exact": 2,
+      "estimate": 32,
+      "error": 30,
+      "replacement_error": 31,
+      "counter_slots": 20
+    },
+    {
+      "method": "Space-Saving",
+      "k": 20,
+      "product": "P017_R0030",
+      "exact": 1,
+      "estimate": 32,
+      "error": 31,
+      "replacement_error": 31,
+      "counter_slots": 20
+    }
+  ],
+  "explanation": "Misra\u2013Gries retains all items above N/k with k-1 counters; Space-Saving uses k counters and tracks replacement error. Candidate ordering can differ from exact top-k.",
+  "fixture": {
+    "catalogue_size": 1000,
+    "event_count": 5000,
+    "seed": 5206
+  },
+  "exact_top10": [
+    [
+      "P005",
+      429
+    ],
+    [
+      "P002",
+      415
+    ],
+    [
+      "P001",
+      412
+    ],
+    [
+      "P003",
+      401
+    ],
+    [
+      "P004",
+      352
+    ],
+    [
+      "P001_R0003",
+      5
+    ],
+    [
+      "P015_R0039",
+      3
+    ],
+    [
+      "P013_R0036",
+      3
+    ],
+    [
+      "P014_R0002",
+      3
+    ],
+    [
+      "P006_R0030",
+      3
+    ]
+  ],
+  "guarantees": {
+    "Bloom": "probabilistic false positives",
+    "HLL": "statistical RSE",
+    "CMS": "probabilistic additive error",
+    "t-digest": "empirical",
+    "MinHash/LSH": "probabilistic candidates",
+    "heavy hitters": "deterministic bounds"
+  },
+  "artifact": "L18_T18",
+  "session": 18,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:57.591473+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

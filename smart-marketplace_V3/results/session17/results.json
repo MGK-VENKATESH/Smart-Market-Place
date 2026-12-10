@@ -1,0 +1,154 @@
+{
+  "title": "Duplicate listings and locality sensitive hashing",
+  "rows": [
+    {
+      "method": "MinHash LSH 16x4",
+      "jaccard_threshold": 0.6,
+      "true_pairs": 7,
+      "candidates": 9,
+      "verified": 7,
+      "precision": 0.7777777777777778,
+      "recall": 1.0
+    },
+    {
+      "method": "SimHash Hamming <= 8",
+      "jaccard_threshold": 0.6,
+      "true_pairs": 7,
+      "candidates": 3,
+      "verified": 3,
+      "precision": 1.0,
+      "recall": 0.42857142857142855
+    },
+    {
+      "method": "SimHash Hamming <= 16",
+      "jaccard_threshold": 0.6,
+      "true_pairs": 7,
+      "candidates": 13,
+      "verified": 7,
+      "precision": 0.5384615384615384,
+      "recall": 1.0
+    },
+    {
+      "method": "MinHash LSH 16x4",
+      "jaccard_threshold": 0.8,
+      "true_pairs": 5,
+      "candidates": 9,
+      "verified": 5,
+      "precision": 0.5555555555555556,
+      "recall": 1.0
+    },
+    {
+      "method": "SimHash Hamming <= 8",
+      "jaccard_threshold": 0.8,
+      "true_pairs": 5,
+      "candidates": 3,
+      "verified": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.4
+    },
+    {
+      "method": "SimHash Hamming <= 16",
+      "jaccard_threshold": 0.8,
+      "true_pairs": 5,
+      "candidates": 13,
+      "verified": 5,
+      "precision": 0.38461538461538464,
+      "recall": 1.0
+    }
+  ],
+  "explanation": "Unigram shingles; exact Jaccard verifies candidates. Hamming distance is not Jaccard. Labels are similarity-based, not human judgments; no listings are automatically merged.",
+  "fixture": {
+    "catalogue_size": 1000,
+    "event_count": 5000,
+    "seed": 5206
+  },
+  "review_pairs": [
+    {
+      "left": 0,
+      "right": 20,
+      "jaccard": 1.0,
+      "minhash_estimate": 1.0,
+      "hamming": 0
+    },
+    {
+      "left": 0,
+      "right": 21,
+      "jaccard": 0.9,
+      "minhash_estimate": 0.921875,
+      "hamming": 13
+    },
+    {
+      "left": 1,
+      "right": 13,
+      "jaccard": 0.7272727272727273,
+      "minhash_estimate": 0.71875,
+      "hamming": 10
+    },
+    {
+      "left": 1,
+      "right": 22,
+      "jaccard": 0.9,
+      "minhash_estimate": 0.921875,
+      "hamming": 6
+    },
+    {
+      "left": 2,
+      "right": 23,
+      "jaccard": 0.8888888888888888,
+      "minhash_estimate": 0.90625,
+      "hamming": 9
+    },
+    {
+      "left": 13,
+      "right": 22,
+      "jaccard": 0.6666666666666666,
+      "minhash_estimate": 0.65625,
+      "hamming": 8
+    },
+    {
+      "left": 20,
+      "right": 21,
+      "jaccard": 0.9,
+      "minhash_estimate": 0.921875,
+      "hamming": 13
+    }
+  ],
+  "fixture_descriptions": [
+    "14-inch laptop with 8 GB RAM and 256 GB SSD.",
+    "15-inch laptop with 16 GB RAM and 512 GB SSD.",
+    "Student laptop with 16 GB RAM, currently unavailable.",
+    "Lightweight programming laptop just below the price limit.",
+    "Smartphone with a 128 GB storage capacity.",
+    "Laptop priced exactly at the exclusive price limit.",
+    "Everyday laptop for browsing and introductory programming.",
+    "10-inch tablet for reading and taking notes.",
+    "Desktop computer with a compact tower case.",
+    "Performance laptop for content creation.",
+    "15-inch laptop with a full-size keyboard.",
+    "Entry-level laptop awaiting a stock replenishment.",
+    "Wireless mouse for portable computers.",
+    "Slim laptop with 16 GB RAM and a 512 GB SSD.",
+    "24-inch monitor for a desk workspace.",
+    "Higher-price laptop with no current stock.",
+    "Smartphone currently out of stock.",
+    "Affordable 13-inch laptop for basic coursework.",
+    "14-inch laptop priced above the query limit.",
+    "Laptop below the limit but currently unavailable.",
+    "14-inch laptop with 8 GB RAM and 256 GB SSD.",
+    "14-inch laptop with 8 GB RAM and 256 GB SSD. premium",
+    "15-inch laptop with 16 GB RAM and 512 GB SSD. new",
+    "Student laptop with 16 GB RAM, currently unavailable. updated"
+  ],
+  "artifact": "L17_T17",
+  "session": 17,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:57.571842+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

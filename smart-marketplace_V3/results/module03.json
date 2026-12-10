@@ -1,0 +1,42 @@
+{
+  "module": 3,
+  "status": "passed",
+  "sessions": [
+    {
+      "session": 13,
+      "title": "Bloom filters for catalogue membership",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.317996+00:00"
+    },
+    {
+      "session": 14,
+      "title": "HyperLogLog for unique visitors",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.459397+00:00"
+    },
+    {
+      "session": 15,
+      "title": "Count Min Sketch for query frequency",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.496576+00:00"
+    },
+    {
+      "session": 16,
+      "title": "Latency percentiles with t digest",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.537576+00:00"
+    },
+    {
+      "session": 17,
+      "title": "Duplicate listings and locality sensitive hashing",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.571842+00:00"
+    },
+    {
+      "session": 18,
+      "title": "Heavy hitters and approximation review",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.591473+00:00"
+    }
+  ]
+}

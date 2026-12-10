@@ -1,0 +1,61 @@
+{
+  "title": "Bloom filters for catalogue membership",
+  "rows": [
+    {
+      "target": 0.1,
+      "bits": 4793,
+      "hashes": 3,
+      "false_negatives": 0,
+      "false_positives": 464,
+      "observed_rate": 0.0928,
+      "expected_rate": 0.10069190038661481,
+      "bytes": 600,
+      "exact_checks": 464
+    },
+    {
+      "target": 0.01,
+      "bits": 9586,
+      "hashes": 7,
+      "false_negatives": 0,
+      "false_positives": 51,
+      "observed_rate": 0.0102,
+      "expected_rate": 0.010034531962677978,
+      "bytes": 1199,
+      "exact_checks": 51
+    },
+    {
+      "target": 0.001,
+      "bits": 14378,
+      "hashes": 10,
+      "false_negatives": 0,
+      "false_positives": 4,
+      "observed_rate": 0.0008,
+      "expected_rate": 0.0009998263715094177,
+      "bytes": 1798,
+      "exact_checks": 4
+    }
+  ],
+  "explanation": "No false negatives for insert-only Bloom filters; positives require exact ID lookup. Rates assume approximately independent uniform hashes.",
+  "fixture": {
+    "catalogue_size": 1000,
+    "event_count": 5000,
+    "seed": 5206
+  },
+  "guided_traces": [
+    "Scalable: fill filter A with 2 IDs; allocate B for next ID; query A OR B. Allocate decreasing error budgets.",
+    "Counting: A maps to [0,1], B to [1,2]; counters [1,2,1]; delete A -> [0,1,1], B remains. Clearing ordinary bit 1 would lose B.",
+    "Cuckoo: fingerprint A has buckets 0/1; B has 0/2. With bucket 0 occupied by A, relocate A to 1, insert B at 0; delete known B from 0."
+  ],
+  "artifact": "L13_T13",
+  "session": 13,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:57.317996+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

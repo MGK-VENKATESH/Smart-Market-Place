@@ -1,0 +1,907 @@
+{
+  "title": "Hardware performance bottlenecks",
+  "cases": [
+    {
+      "size": 20,
+      "correctness": {
+        "contiguous": {
+          "equal": true,
+          "count": 6,
+          "ids_sha256": "eb56ec53ca53c5e048e72052fd5af48a4632e94bf1382c76afe48275a32730b2",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ]
+        },
+        "scattered": {
+          "equal": true,
+          "count": 6,
+          "ids_sha256": "eb56ec53ca53c5e048e72052fd5af48a4632e94bf1382c76afe48275a32730b2",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ]
+        },
+        "eager": {
+          "equal": true,
+          "count": 6,
+          "ids_sha256": "eb56ec53ca53c5e048e72052fd5af48a4632e94bf1382c76afe48275a32730b2",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ]
+        },
+        "numpy": {
+          "equal": true,
+          "count": 6,
+          "ids_sha256": "eb56ec53ca53c5e048e72052fd5af48a4632e94bf1382c76afe48275a32730b2",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018"
+          ]
+        }
+      },
+      "timing": {
+        "contiguous": {
+          "median_us": 1.9782714843746136,
+          "min_us": 1.9685974121091272,
+          "max_us": 2.0781350097654956,
+          "samples_us": [
+            1.9837341308599419,
+            2.0781350097654956,
+            2.003723144530789,
+            1.9782714843746136,
+            1.9685974121091272,
+            1.973754882812241,
+            1.9747416992186086
+          ],
+          "batch_size": 4096
+        },
+        "scattered": {
+          "median_us": 1.9657692871093146,
+          "min_us": 1.9458312988281101,
+          "max_us": 2.0348510742186283,
+          "samples_us": [
+            2.0348510742186283,
+            1.9899597167973362,
+            2.0069782714843623,
+            1.9657692871093146,
+            1.9622395019524426,
+            1.9552001953122498,
+            1.9458312988281101
+          ],
+          "batch_size": 4096
+        },
+        "eager_predicates": {
+          "median_us": 2.6140341796883346,
+          "min_us": 2.583353515625206,
+          "max_us": 2.678588867186665,
+          "samples_us": [
+            2.666544921875111,
+            2.6140341796883346,
+            2.678588867186665,
+            2.583353515625206,
+            2.588378906249675,
+            2.5852255859364766,
+            2.620849609375961
+          ],
+          "batch_size": 2048
+        },
+        "numpy_vectorized": {
+          "median_us": 3.614217285155888,
+          "min_us": 3.557312011719799,
+          "max_us": 4.619791503906664,
+          "samples_us": [
+            4.619791503906664,
+            3.731404785154921,
+            3.614217285155888,
+            3.5931396484382985,
+            3.592346191405582,
+            4.005737304687424,
+            3.557312011719799
+          ],
+          "batch_size": 2048
+        }
+      },
+      "packed_record_bytes": 640,
+      "offset_bytes": 160,
+      "simulated_cache_by_capacity_KiB": {
+        "32": {
+          "contiguous": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          },
+          "scattered": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          }
+        },
+        "256": {
+          "contiguous": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          },
+          "scattered": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          }
+        },
+        "8192": {
+          "contiguous": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          },
+          "scattered": {
+            "accesses": 20,
+            "misses": 10,
+            "hits": 10
+          }
+        }
+      },
+      "vectorization": "NumPy 1.26.4: native array expressions measured; SIMD instruction use was not inspected. Includes conversion of matching indices to IDs; array construction excluded."
+    },
+    {
+      "size": 1000,
+      "correctness": {
+        "contiguous": {
+          "equal": true,
+          "count": 300,
+          "ids_sha256": "d6f660153bfa4d731dc134687efdbfd80d35a63323dcb344280df3cf002ae376",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "scattered": {
+          "equal": true,
+          "count": 300,
+          "ids_sha256": "d6f660153bfa4d731dc134687efdbfd80d35a63323dcb344280df3cf002ae376",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "eager": {
+          "equal": true,
+          "count": 300,
+          "ids_sha256": "d6f660153bfa4d731dc134687efdbfd80d35a63323dcb344280df3cf002ae376",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "numpy": {
+          "equal": true,
+          "count": 300,
+          "ids_sha256": "d6f660153bfa4d731dc134687efdbfd80d35a63323dcb344280df3cf002ae376",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        }
+      },
+      "timing": {
+        "contiguous": {
+          "median_us": 97.08137499997437,
+          "min_us": 96.76431249999729,
+          "max_us": 98.94010937500086,
+          "samples_us": [
+            97.08137499997437,
+            96.76431249999729,
+            98.76106250000794,
+            96.86459374996792,
+            98.62304687496825,
+            96.9518125000235,
+            98.94010937500086
+          ],
+          "batch_size": 64
+        },
+        "scattered": {
+          "median_us": 98.17251562499463,
+          "min_us": 98.03059374996481,
+          "max_us": 99.03710937503307,
+          "samples_us": [
+            98.17251562499463,
+            98.75390625002645,
+            98.03059374996481,
+            98.15495312498479,
+            98.27864062500468,
+            98.07160937497228,
+            99.03710937503307
+          ],
+          "batch_size": 64
+        },
+        "eager_predicates": {
+          "median_us": 131.51953125001282,
+          "min_us": 131.13021874999743,
+          "max_us": 132.59570312501577,
+          "samples_us": [
+            131.13021874999743,
+            131.14584375001348,
+            131.70637499998472,
+            131.71028124997486,
+            131.51953125001282,
+            131.3385468749706,
+            132.59570312501577
+          ],
+          "batch_size": 64
+        },
+        "numpy_vectorized": {
+          "median_us": 27.448242187491644,
+          "min_us": 27.276855468744145,
+          "max_us": 27.85205078126296,
+          "samples_us": [
+            27.391437499996172,
+            27.448242187491644,
+            27.39762500000853,
+            27.506835937496366,
+            27.276855468744145,
+            27.465496093753707,
+            27.85205078126296
+          ],
+          "batch_size": 256
+        }
+      },
+      "packed_record_bytes": 32000,
+      "offset_bytes": 8000,
+      "simulated_cache_by_capacity_KiB": {
+        "32": {
+          "contiguous": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          },
+          "scattered": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          }
+        },
+        "256": {
+          "contiguous": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          },
+          "scattered": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          }
+        },
+        "8192": {
+          "contiguous": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          },
+          "scattered": {
+            "accesses": 1000,
+            "misses": 500,
+            "hits": 500
+          }
+        }
+      },
+      "vectorization": "NumPy 1.26.4: native array expressions measured; SIMD instruction use was not inspected. Includes conversion of matching indices to IDs; array construction excluded."
+    },
+    {
+      "size": 10000,
+      "correctness": {
+        "contiguous": {
+          "equal": true,
+          "count": 3000,
+          "ids_sha256": "9518cf4203ff7ef208eba702c59f4013f0b156846ef22deff1b1082ef2f97221",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "scattered": {
+          "equal": true,
+          "count": 3000,
+          "ids_sha256": "9518cf4203ff7ef208eba702c59f4013f0b156846ef22deff1b1082ef2f97221",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "eager": {
+          "equal": true,
+          "count": 3000,
+          "ids_sha256": "9518cf4203ff7ef208eba702c59f4013f0b156846ef22deff1b1082ef2f97221",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        },
+        "numpy": {
+          "equal": true,
+          "count": 3000,
+          "ids_sha256": "9518cf4203ff7ef208eba702c59f4013f0b156846ef22deff1b1082ef2f97221",
+          "expected_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ],
+          "observed_first_20": [
+            "P001",
+            "P004",
+            "P007",
+            "P011",
+            "P014",
+            "P018",
+            "P001_R0001",
+            "P004_R0001",
+            "P007_R0001",
+            "P011_R0001",
+            "P014_R0001",
+            "P018_R0001",
+            "P001_R0002",
+            "P004_R0002",
+            "P007_R0002",
+            "P011_R0002",
+            "P014_R0002",
+            "P018_R0002",
+            "P001_R0003",
+            "P004_R0003"
+          ]
+        }
+      },
+      "timing": {
+        "contiguous": {
+          "median_us": 971.1406249999221,
+          "min_us": 963.1509999996624,
+          "max_us": 1019.4896249999807,
+          "samples_us": [
+            963.1509999996624,
+            971.1406249999221,
+            967.0052500001525,
+            974.6771249998787,
+            969.5208750000183,
+            1018.7291250001174,
+            1019.4896249999807
+          ],
+          "batch_size": 8
+        },
+        "scattered": {
+          "median_us": 977.7500000001105,
+          "min_us": 964.3281250002467,
+          "max_us": 1010.6197500001634,
+          "samples_us": [
+            967.1615000002021,
+            964.3281250002467,
+            977.7500000001105,
+            978.5417499998949,
+            977.5833750000907,
+            985.2187499999054,
+            1010.6197500001634
+          ],
+          "batch_size": 8
+        },
+        "eager_predicates": {
+          "median_us": 1324.166749999911,
+          "min_us": 1317.6145000004524,
+          "max_us": 1398.2395000002866,
+          "samples_us": [
+            1318.0520000002361,
+            1317.6145000004524,
+            1318.6664999995655,
+            1324.166749999911,
+            1329.8749999997028,
+            1328.0832500006668,
+            1398.2395000002866
+          ],
+          "batch_size": 4
+        },
+        "numpy_vectorized": {
+          "median_us": 240.5611875000435,
+          "min_us": 236.37237499996021,
+          "max_us": 258.05859375005457,
+          "samples_us": [
+            245.1432187499103,
+            240.5611875000435,
+            236.37237499996021,
+            239.34375000000952,
+            237.5833437500141,
+            258.05859375005457,
+            245.2994687500709
+          ],
+          "batch_size": 32
+        }
+      },
+      "packed_record_bytes": 320000,
+      "offset_bytes": 80000,
+      "simulated_cache_by_capacity_KiB": {
+        "32": {
+          "contiguous": {
+            "accesses": 10000,
+            "misses": 5000,
+            "hits": 5000
+          },
+          "scattered": {
+            "accesses": 10000,
+            "misses": 9491,
+            "hits": 509
+          }
+        },
+        "256": {
+          "contiguous": {
+            "accesses": 10000,
+            "misses": 5000,
+            "hits": 5000
+          },
+          "scattered": {
+            "accesses": 10000,
+            "misses": 5934,
+            "hits": 4066
+          }
+        },
+        "8192": {
+          "contiguous": {
+            "accesses": 10000,
+            "misses": 5000,
+            "hits": 5000
+          },
+          "scattered": {
+            "accesses": 10000,
+            "misses": 5000,
+            "hits": 5000
+          }
+        }
+      },
+      "vectorization": "NumPy 1.26.4: native array expressions measured; SIMD instruction use was not inspected. Includes conversion of matching indices to IDs; array construction excluded."
+    }
+  ],
+  "input": "Original 20 records repeated deterministically; scattered physical order uses seed 5206. Logical query order is identical.",
+  "prediction": "Sequential physical addresses should exploit locality; scattered access may cost more. Python execution overhead can dominate or obscure this effect.",
+  "observation": "At 10000 records scattered/contiguous median ratio was 1.007. This is elapsed time, not proof of cache misses or branch stalls.",
+  "explanation": "The same offset-indexed loop and three predicates are used for both layouts. Eager evaluation removes predicate short-circuiting but performs all comparisons; it is not guaranteed faster or branch-free machine code. Actual cache counters were not collected.",
+  "cache_model": "Three independent cold fully-associative LRU simulations (32/256/8192 KiB); 64-byte lines, 32-byte aligned records. They are illustrative capacities, not measured L1/L2/L3 sizes. Offset and ID arrays, prefetching, associativity and interpreter traffic are excluded.",
+  "branch_trace": {
+    "kind": "synthetic one-bit predictor initially predicting false",
+    "grouped": {
+      "branches": 20,
+      "mispredictions": 1
+    },
+    "alternating": {
+      "branches": 20,
+      "mispredictions": 19
+    }
+  },
+  "hardware_traces": {
+    "kind": "synthetic guided traces; no NUMA/GPU hardware counters measured",
+    "numa": {
+      "assumed_local_ns": 80,
+      "assumed_remote_ns": 160,
+      "accesses": [
+        "local",
+        "remote",
+        "remote",
+        "local",
+        "remote",
+        "local",
+        "remote",
+        "local"
+      ],
+      "mixed_ns": 960,
+      "all_local_ns": 640,
+      "lesson": "Place work near its data; this serial latency sum ignores overlap and bandwidth."
+    },
+    "gpu": {
+      "input_bytes": 320000,
+      "assumed_host_link_GBps": 12,
+      "one_upload_us": 26.666666666666668,
+      "assumed_launch_us": 10,
+      "assumed_kernel_us": 4,
+      "result_bytes": 24000,
+      "one_download_us": 2.0,
+      "hierarchy": "Host RAM -> device global memory; shared memory and registers are on-chip, capacity-limited storage. Coalesced accesses reduce transactions.",
+      "lesson": "A fast kernel can lose to transfer and launch overhead. Reuse resident data; these assumed numbers are not this GPU's performance."
+    },
+    "simd": {
+      "lanes": 4,
+      "prices": [
+        45000,
+        62000,
+        55000,
+        59999
+      ],
+      "stock": [
+        12,
+        5,
+        0,
+        3
+      ],
+      "category_mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "price_mask": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "stock_mask": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "combined_mask": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "lesson": "Independent fixed-width comparisons can use SIMD masks. Python bitwise booleans alone do not prove native SIMD or branch-free machine code."
+    }
+  },
+  "sources": [
+    "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/"
+  ],
+  "artifact": "L02_T02",
+  "session": 2,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:54.880346+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

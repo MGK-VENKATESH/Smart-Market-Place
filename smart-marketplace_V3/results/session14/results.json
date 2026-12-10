@@ -1,0 +1,143 @@
+{
+  "title": "HyperLogLog for unique visitors",
+  "rows": [
+    {
+      "seed": 0,
+      "registers": 64,
+      "exact": 1699,
+      "estimate": 1656.8,
+      "relative_error": 0.024840433035673234,
+      "expected_rse": 0.13,
+      "bytes": 64,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 0,
+      "registers": 256,
+      "exact": 1699,
+      "estimate": 1543.96,
+      "relative_error": 0.09125317761793235,
+      "expected_rse": 0.065,
+      "bytes": 256,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 0,
+      "registers": 1024,
+      "exact": 1699,
+      "estimate": 1698.28,
+      "relative_error": 0.0004263796559368849,
+      "expected_rse": 0.0325,
+      "bytes": 1024,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 0,
+      "registers": 4096,
+      "exact": 1699,
+      "estimate": 1690.39,
+      "relative_error": 0.005066611338494325,
+      "expected_rse": 0.01625,
+      "bytes": 4096,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 1,
+      "registers": 64,
+      "exact": 1699,
+      "estimate": 1631.58,
+      "relative_error": 0.039680399025944724,
+      "expected_rse": 0.13,
+      "bytes": 64,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 1,
+      "registers": 256,
+      "exact": 1699,
+      "estimate": 1832.76,
+      "relative_error": 0.0787276209489611,
+      "expected_rse": 0.065,
+      "bytes": 256,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 1,
+      "registers": 1024,
+      "exact": 1699,
+      "estimate": 1682.64,
+      "relative_error": 0.009628199233292568,
+      "expected_rse": 0.0325,
+      "bytes": 1024,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 1,
+      "registers": 4096,
+      "exact": 1699,
+      "estimate": 1681.34,
+      "relative_error": 0.010396377473742594,
+      "expected_rse": 0.01625,
+      "bytes": 4096,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 2,
+      "registers": 64,
+      "exact": 1699,
+      "estimate": 1712.77,
+      "relative_error": 0.008105806426763394,
+      "expected_rse": 0.13,
+      "bytes": 64,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 2,
+      "registers": 256,
+      "exact": 1699,
+      "estimate": 1750.94,
+      "relative_error": 0.030569962940414915,
+      "expected_rse": 0.065,
+      "bytes": 256,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 2,
+      "registers": 1024,
+      "exact": 1699,
+      "estimate": 1698.28,
+      "relative_error": 0.0004263796559368849,
+      "expected_rse": 0.0325,
+      "bytes": 1024,
+      "exact_set_shallow_bytes": 131288
+    },
+    {
+      "seed": 2,
+      "registers": 4096,
+      "exact": 1699,
+      "estimate": 1667.79,
+      "relative_error": 0.018368998775810164,
+      "expected_rse": 0.01625,
+      "bytes": 4096,
+      "exact_set_shallow_bytes": 131288
+    }
+  ],
+  "explanation": "Register-wise max merges compatible sketches; linear counting handles small cardinality. RSE is statistical, not a strict bound.",
+  "fixture": {
+    "catalogue_size": 1000,
+    "event_count": 5000,
+    "seed": 5206
+  },
+  "artifact": "L14_T14",
+  "session": 14,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:57.459397+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}

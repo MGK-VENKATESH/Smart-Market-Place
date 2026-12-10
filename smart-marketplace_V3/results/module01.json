@@ -1,0 +1,43 @@
+{
+  "module": 1,
+  "status": "passed",
+  "sessions": [
+    {
+      "session": 1,
+      "title": "Computational models",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:54.003443+00:00"
+    },
+    {
+      "session": 2,
+      "title": "Hardware bottlenecks",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:54.880346+00:00"
+    },
+    {
+      "session": 3,
+      "title": "Amortised analysis",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:54.935156+00:00"
+    },
+    {
+      "session": 4,
+      "title": "Expected complexity",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:55.222402+00:00"
+    },
+    {
+      "session": 5,
+      "title": "Profiling and optimisation",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:55.679330+00:00"
+    },
+    {
+      "session": 6,
+      "title": "Choosing a model",
+      "status": "passed",
+      "run_utc": "2026-12-10T13:21:57.171564+00:00"
+    }
+  ],
+  "hardware_evidence": "Python/NumPy elapsed times measured; cache, predictor, NUMA, GPU and SIMD lane examples explicitly simulated or guided."
+}

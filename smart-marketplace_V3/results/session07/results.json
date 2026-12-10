@@ -1,0 +1,80 @@
+{
+  "title": "Range queries and lazy updates",
+  "input_daily_sales": [
+    12,
+    7,
+    5,
+    9,
+    4,
+    11,
+    6,
+    8
+  ],
+  "range_checks": [
+    {
+      "range": [
+        0,
+        8
+      ],
+      "expected": 62,
+      "fenwick": 62,
+      "segment": 62
+    },
+    {
+      "range": [
+        2,
+        5
+      ],
+      "expected": 18,
+      "fenwick": 18,
+      "segment": 18
+    },
+    {
+      "range": [
+        4,
+        4
+      ],
+      "expected": 0,
+      "fenwick": 0,
+      "segment": 0
+    },
+    {
+      "range": [
+        7,
+        8
+      ],
+      "expected": 8,
+      "fenwick": 8,
+      "segment": 8
+    }
+  ],
+  "update_check": {
+    "range_add": [
+      1,
+      6,
+      3
+    ],
+    "expected_total": 77,
+    "fenwick_total": 77,
+    "segment_total": 77
+  },
+  "complexity": {
+    "Fenwick point_update": "O(log n)",
+    "Fenwick range_sum": "O(log n)",
+    "lazy segment range_add/range_sum": "O(log n)",
+    "naive range_sum": "O(n)"
+  },
+  "explanation": "Fenwick is compact for point updates and prefix/range sums. Lazy segment trees support range updates while deferring propagation; empty and boundary ranges are half-open.",
+  "artifact": "L07_T07",
+  "session": 7,
+  "status": "passed",
+  "run_utc": "2026-12-10T13:21:57.176268+00:00",
+  "environment": {
+    "python": "3.9.21",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "logical_cpus": 8
+  },
+  "fixture_sha256": "5994728c83b124dadc36ffd2a08c8c2b786eef01645694aff183308ed03aeac1",
+  "timing_protocol": "Warm-process calibrated batches, 7 samples in seeded shuffled order; median in microseconds. timeit disables cyclic GC. No CPU pinning/cache flushing. Parsing, profiling and tracing excluded unless explicitly named."
+}
