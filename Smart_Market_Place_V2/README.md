@@ -75,9 +75,9 @@ sudo ln -sfn "$(brew --prefix)/opt/openjdk@21/libexec/openjdk.jdk" \
 java -version
 ~~~
 
-## Algorithm Engineering project sessions 1-12
+## Algorithm Engineering project sessions 1-18
 
-The application now includes a **Project sessions 1-12** page and command-line experiment runners aligned with the KL project-based session plan.
+The application includes a **Project sessions 1-12** page and a separate **Module 3 · Sessions 13-18** page, plus reproducible command-line runners aligned with the supplied KL project-based session plan.
 
 ### Module 1 — Sessions 1-6
 
@@ -105,11 +105,30 @@ python -m marketplace session8
 # ... through session12
 ~~~
 
-Run a complete module or all twelve sessions:
+### Module 3 — Sessions 13-18
+
+13. Bloom filters for catalogue membership; scalable, counting and cuckoo variants are explained with guided traces.
+14. HyperLogLog unique-visitor estimation.
+15. Count-Min Sketch query-frequency estimates.
+16. t-digest latency quantiles (empirical accuracy; no universal strict bound claimed).
+17. Shingle Jaccard / MinHash-LSH concepts and SimHash; exact Jaccard verifies the implemented near-duplicate candidates.
+18. Misra-Gries heavy-hitter candidates, checked against exact fixture frequencies.
+
+The six sessions provide seeded fixtures, reference checks, memory/error evidence and `expected_vs_observed.json` artifacts. Standard-library implementations keep local macOS setup lightweight. Approximate methods are presented with their limitations rather than as exact results.
+
+Run a session or complete module:
+
+~~~bash
+python -m marketplace session13
+python -m marketplace module3
+~~~
+
+Run a complete module or all eighteen sessions:
 
 ~~~bash
 python -m marketplace module1
 python -m marketplace module2
+python -m marketplace module3
 python -m marketplace all-sessions
 ~~~
 
